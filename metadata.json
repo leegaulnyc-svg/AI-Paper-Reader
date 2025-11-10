@@ -1,0 +1,5 @@
+{
+  "name": "AI Paper Reader",
+  "description": "An application that ingests a PDF research paper, generates a summary, and then reads both the summary and the full text aloud using AI.",
+  "requestFramePermissions": []
+}
